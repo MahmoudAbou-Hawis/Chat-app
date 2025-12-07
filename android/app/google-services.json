@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918433381227",
+    "project_id": "fir-messagingchat",
+    "storage_bucket": "fir-messagingchat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918433381227:android:71a6eb390ea44a38876a2e",
+        "android_client_info": {
+          "package_name": "com.example.chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbVQRu6fiTS8P0mMNjFqDgPtgr1VWajU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
